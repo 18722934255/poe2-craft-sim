@@ -1,0 +1,1430 @@
+{
+  "categories": [
+    {
+      "id": "One_Hand_Swords",
+      "group": "单手武器",
+      "name": "单手剑",
+      "craftType": "weapon",
+      "itemCount": 27,
+      "normalCount": 161,
+      "prefixCount": 70,
+      "suffixCount": 91,
+      "desecratedCount": 18,
+      "essenceCount": 44,
+      "corruptedCount": 12,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Daggers",
+      "group": "单手武器",
+      "name": "匕首",
+      "craftType": "weapon",
+      "itemCount": 24,
+      "normalCount": 157,
+      "prefixCount": 70,
+      "suffixCount": 87,
+      "desecratedCount": 18,
+      "essenceCount": 44,
+      "corruptedCount": 12,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Claws",
+      "group": "单手武器",
+      "name": "爪",
+      "craftType": "weapon",
+      "itemCount": 13,
+      "normalCount": 144,
+      "prefixCount": 70,
+      "suffixCount": 74,
+      "desecratedCount": 6,
+      "essenceCount": 0,
+      "corruptedCount": 9,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Wands",
+      "group": "单手武器",
+      "name": "法杖",
+      "craftType": "weapon",
+      "itemCount": 19,
+      "normalCount": 152,
+      "prefixCount": 67,
+      "suffixCount": 85,
+      "desecratedCount": 15,
+      "essenceCount": 30,
+      "corruptedCount": 14,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "One_Hand_Axes",
+      "group": "单手武器",
+      "name": "单手斧",
+      "craftType": "weapon",
+      "itemCount": 13,
+      "normalCount": 144,
+      "prefixCount": 70,
+      "suffixCount": 74,
+      "desecratedCount": 6,
+      "essenceCount": 44,
+      "corruptedCount": 12,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "One_Hand_Maces",
+      "group": "单手武器",
+      "name": "单手锤",
+      "craftType": "weapon",
+      "itemCount": 44,
+      "normalCount": 155,
+      "prefixCount": 70,
+      "suffixCount": 85,
+      "desecratedCount": 17,
+      "essenceCount": 45,
+      "corruptedCount": 12,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Sceptres",
+      "group": "单手武器",
+      "name": "权杖",
+      "craftType": "weapon",
+      "itemCount": 16,
+      "normalCount": 150,
+      "prefixCount": 74,
+      "suffixCount": 76,
+      "desecratedCount": 0,
+      "essenceCount": 21,
+      "corruptedCount": 6,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Spears",
+      "group": "单手武器",
+      "name": "长矛",
+      "craftType": "weapon",
+      "itemCount": 37,
+      "normalCount": 160,
+      "prefixCount": 70,
+      "suffixCount": 90,
+      "desecratedCount": 17,
+      "essenceCount": 45,
+      "corruptedCount": 12,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Flails",
+      "group": "单手武器",
+      "name": "链锤",
+      "craftType": "weapon",
+      "itemCount": 13,
+      "normalCount": 152,
+      "prefixCount": 70,
+      "suffixCount": 82,
+      "desecratedCount": 6,
+      "essenceCount": 44,
+      "corruptedCount": 12,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Bows",
+      "group": "双手武器",
+      "name": "弓",
+      "craftType": "weapon",
+      "itemCount": 37,
+      "normalCount": 144,
+      "prefixCount": 71,
+      "suffixCount": 73,
+      "desecratedCount": 17,
+      "essenceCount": 45,
+      "corruptedCount": 11,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Crossbows",
+      "group": "双手武器",
+      "name": "十字弓",
+      "craftType": "weapon",
+      "itemCount": 38,
+      "normalCount": 151,
+      "prefixCount": 71,
+      "suffixCount": 80,
+      "desecratedCount": 15,
+      "essenceCount": 45,
+      "corruptedCount": 11,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Quarterstaves",
+      "group": "双手武器",
+      "name": "细杖",
+      "craftType": "weapon",
+      "itemCount": 39,
+      "normalCount": 153,
+      "prefixCount": 70,
+      "suffixCount": 83,
+      "desecratedCount": 12,
+      "essenceCount": 45,
+      "corruptedCount": 12,
+      "bloodmarkCount": 6
+    },
+    {
+      "id": "Staves",
+      "group": "双手武器",
+      "name": "长杖",
+      "craftType": "weapon",
+      "itemCount": 19,
+      "normalCount": 158,
+      "prefixCount": 73,
+      "suffixCount": 85,
+      "desecratedCount": 14,
+      "essenceCount": 30,
+      "corruptedCount": 14,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Two_Hand_Swords",
+      "group": "双手武器",
+      "name": "双手剑",
+      "craftType": "weapon",
+      "itemCount": 36,
+      "normalCount": 161,
+      "prefixCount": 70,
+      "suffixCount": 91,
+      "desecratedCount": 18,
+      "essenceCount": 44,
+      "corruptedCount": 12,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Two_Hand_Axes",
+      "group": "双手武器",
+      "name": "双手斧",
+      "craftType": "weapon",
+      "itemCount": 13,
+      "normalCount": 144,
+      "prefixCount": 70,
+      "suffixCount": 74,
+      "desecratedCount": 6,
+      "essenceCount": 44,
+      "corruptedCount": 12,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Two_Hand_Maces",
+      "group": "双手武器",
+      "name": "双手锤",
+      "craftType": "weapon",
+      "itemCount": 43,
+      "normalCount": 155,
+      "prefixCount": 70,
+      "suffixCount": 85,
+      "desecratedCount": 17,
+      "essenceCount": 45,
+      "corruptedCount": 12,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Talismans",
+      "group": "双手武器",
+      "name": "魔符",
+      "craftType": "weapon",
+      "itemCount": 31,
+      "normalCount": 161,
+      "prefixCount": 70,
+      "suffixCount": 91,
+      "desecratedCount": 18,
+      "essenceCount": 45,
+      "corruptedCount": 9,
+      "bloodmarkCount": 7
+    },
+    {
+      "id": "Traps",
+      "group": "双手武器",
+      "name": "陷阱",
+      "craftType": "weapon",
+      "itemCount": 22,
+      "normalCount": 149,
+      "prefixCount": 71,
+      "suffixCount": 78,
+      "desecratedCount": 18,
+      "essenceCount": 20,
+      "corruptedCount": 9,
+      "bloodmarkCount": 2
+    },
+    {
+      "id": "Quivers",
+      "group": "副手",
+      "name": "箭袋",
+      "craftType": "quiver",
+      "itemCount": 11,
+      "normalCount": 97,
+      "prefixCount": 53,
+      "suffixCount": 44,
+      "desecratedCount": 8,
+      "essenceCount": 15,
+      "corruptedCount": 9,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Foci",
+      "group": "副手",
+      "name": "法器",
+      "craftType": "armour",
+      "itemCount": 51,
+      "normalCount": 108,
+      "prefixCount": 40,
+      "suffixCount": 68,
+      "desecratedCount": 18,
+      "essenceCount": 57,
+      "corruptedCount": 4,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Tower_Shields",
+      "group": "副手",
+      "name": "塔盾",
+      "craftType": "armour",
+      "itemCount": 60,
+      "normalCount": 86,
+      "prefixCount": 27,
+      "suffixCount": 59,
+      "desecratedCount": 21,
+      "essenceCount": 48,
+      "corruptedCount": 6,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Targes",
+      "group": "副手",
+      "name": "圆盾",
+      "craftType": "armour",
+      "itemCount": 47,
+      "normalCount": 86,
+      "prefixCount": 27,
+      "suffixCount": 59,
+      "desecratedCount": 21,
+      "essenceCount": 48,
+      "corruptedCount": 6,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Bucklers",
+      "group": "副手",
+      "name": "轻盾",
+      "craftType": "armour",
+      "itemCount": 51,
+      "normalCount": 118,
+      "prefixCount": 45,
+      "suffixCount": 73,
+      "desecratedCount": 14,
+      "essenceCount": 48,
+      "corruptedCount": 7,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Crest_Shields",
+      "group": "副手",
+      "name": "纹章盾",
+      "craftType": "armour",
+      "itemCount": 45,
+      "normalCount": 92,
+      "prefixCount": 27,
+      "suffixCount": 65,
+      "desecratedCount": 19,
+      "essenceCount": 48,
+      "corruptedCount": 6,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Body_Armours_str",
+      "group": "胸甲",
+      "name": "胸甲 (护甲)",
+      "craftType": "armour",
+      "itemCount": 54,
+      "normalCount": 144,
+      "prefixCount": 59,
+      "suffixCount": 85,
+      "desecratedCount": 10,
+      "essenceCount": 52,
+      "corruptedCount": 9,
+      "bloodmarkCount": 5
+    },
+    {
+      "id": "Body_Armours_dex",
+      "group": "胸甲",
+      "name": "胸甲 (闪避)",
+      "craftType": "armour",
+      "itemCount": 57,
+      "normalCount": 144,
+      "prefixCount": 59,
+      "suffixCount": 85,
+      "desecratedCount": 12,
+      "essenceCount": 52,
+      "corruptedCount": 9,
+      "bloodmarkCount": 5
+    },
+    {
+      "id": "Body_Armours_int",
+      "group": "胸甲",
+      "name": "胸甲 (能量护盾)",
+      "craftType": "armour",
+      "itemCount": 58,
+      "normalCount": 141,
+      "prefixCount": 59,
+      "suffixCount": 82,
+      "desecratedCount": 11,
+      "essenceCount": 52,
+      "corruptedCount": 9,
+      "bloodmarkCount": 5
+    },
+    {
+      "id": "Body_Armours_str_dex",
+      "group": "胸甲",
+      "name": "胸甲 (护甲/闪避)",
+      "craftType": "armour",
+      "itemCount": 61,
+      "normalCount": 155,
+      "prefixCount": 56,
+      "suffixCount": 99,
+      "desecratedCount": 12,
+      "essenceCount": 52,
+      "corruptedCount": 9,
+      "bloodmarkCount": 6
+    },
+    {
+      "id": "Body_Armours_str_int",
+      "group": "胸甲",
+      "name": "胸甲 (护甲/护盾)",
+      "craftType": "armour",
+      "itemCount": 59,
+      "normalCount": 152,
+      "prefixCount": 56,
+      "suffixCount": 96,
+      "desecratedCount": 11,
+      "essenceCount": 52,
+      "corruptedCount": 9,
+      "bloodmarkCount": 6
+    },
+    {
+      "id": "Body_Armours_dex_int",
+      "group": "胸甲",
+      "name": "胸甲 (闪避/护盾)",
+      "craftType": "armour",
+      "itemCount": 55,
+      "normalCount": 152,
+      "prefixCount": 56,
+      "suffixCount": 96,
+      "desecratedCount": 13,
+      "essenceCount": 52,
+      "corruptedCount": 9,
+      "bloodmarkCount": 6
+    },
+    {
+      "id": "Body_Armours_str_dex_int",
+      "group": "胸甲",
+      "name": "胸甲 (三防)",
+      "craftType": "armour",
+      "itemCount": 11,
+      "normalCount": 203,
+      "prefixCount": 93,
+      "suffixCount": 110,
+      "desecratedCount": 13,
+      "essenceCount": 52,
+      "corruptedCount": 8,
+      "bloodmarkCount": 7
+    },
+    {
+      "id": "Helmets_str",
+      "group": "头部",
+      "name": "头盔 (护甲)",
+      "craftType": "armour",
+      "itemCount": 42,
+      "normalCount": 137,
+      "prefixCount": 59,
+      "suffixCount": 78,
+      "desecratedCount": 14,
+      "essenceCount": 56,
+      "corruptedCount": 9,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Helmets_dex",
+      "group": "头部",
+      "name": "头盔 (闪避)",
+      "craftType": "armour",
+      "itemCount": 45,
+      "normalCount": 137,
+      "prefixCount": 59,
+      "suffixCount": 78,
+      "desecratedCount": 13,
+      "essenceCount": 56,
+      "corruptedCount": 9,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Helmets_int",
+      "group": "头部",
+      "name": "头盔 (能量护盾)",
+      "craftType": "armour",
+      "itemCount": 45,
+      "normalCount": 125,
+      "prefixCount": 59,
+      "suffixCount": 66,
+      "desecratedCount": 12,
+      "essenceCount": 56,
+      "corruptedCount": 9,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Helmets_str_dex",
+      "group": "头部",
+      "name": "头盔 (护甲/闪避)",
+      "craftType": "armour",
+      "itemCount": 39,
+      "normalCount": 147,
+      "prefixCount": 56,
+      "suffixCount": 91,
+      "desecratedCount": 16,
+      "essenceCount": 56,
+      "corruptedCount": 9,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Helmets_str_int",
+      "group": "头部",
+      "name": "头盔 (护甲/护盾)",
+      "craftType": "armour",
+      "itemCount": 41,
+      "normalCount": 135,
+      "prefixCount": 56,
+      "suffixCount": 79,
+      "desecratedCount": 15,
+      "essenceCount": 56,
+      "corruptedCount": 9,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Helmets_dex_int",
+      "group": "头部",
+      "name": "头盔 (闪避/护盾)",
+      "craftType": "armour",
+      "itemCount": 38,
+      "normalCount": 135,
+      "prefixCount": 56,
+      "suffixCount": 79,
+      "desecratedCount": 14,
+      "essenceCount": 56,
+      "corruptedCount": 9,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Gloves_str",
+      "group": "手套",
+      "name": "手套 (护甲)",
+      "craftType": "armour",
+      "itemCount": 34,
+      "normalCount": 182,
+      "prefixCount": 83,
+      "suffixCount": 99,
+      "desecratedCount": 8,
+      "essenceCount": 63,
+      "corruptedCount": 9,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Gloves_dex",
+      "group": "手套",
+      "name": "手套 (闪避)",
+      "craftType": "armour",
+      "itemCount": 33,
+      "normalCount": 174,
+      "prefixCount": 83,
+      "suffixCount": 91,
+      "desecratedCount": 10,
+      "essenceCount": 63,
+      "corruptedCount": 9,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Gloves_int",
+      "group": "手套",
+      "name": "手套 (能量护盾)",
+      "craftType": "armour",
+      "itemCount": 35,
+      "normalCount": 178,
+      "prefixCount": 83,
+      "suffixCount": 95,
+      "desecratedCount": 11,
+      "essenceCount": 63,
+      "corruptedCount": 9,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Gloves_str_dex",
+      "group": "手套",
+      "name": "手套 (护甲/闪避)",
+      "craftType": "armour",
+      "itemCount": 30,
+      "normalCount": 184,
+      "prefixCount": 80,
+      "suffixCount": 104,
+      "desecratedCount": 10,
+      "essenceCount": 63,
+      "corruptedCount": 9,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Gloves_str_int",
+      "group": "手套",
+      "name": "手套 (护甲/护盾)",
+      "craftType": "armour",
+      "itemCount": 29,
+      "normalCount": 188,
+      "prefixCount": 80,
+      "suffixCount": 108,
+      "desecratedCount": 11,
+      "essenceCount": 63,
+      "corruptedCount": 9,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Gloves_dex_int",
+      "group": "手套",
+      "name": "手套 (闪避/护盾)",
+      "craftType": "armour",
+      "itemCount": 30,
+      "normalCount": 180,
+      "prefixCount": 80,
+      "suffixCount": 100,
+      "desecratedCount": 13,
+      "essenceCount": 63,
+      "corruptedCount": 9,
+      "bloodmarkCount": 4
+    },
+    {
+      "id": "Boots_str",
+      "group": "鞋子",
+      "name": "鞋子 (护甲)",
+      "craftType": "armour",
+      "itemCount": 33,
+      "normalCount": 129,
+      "prefixCount": 44,
+      "suffixCount": 85,
+      "desecratedCount": 15,
+      "essenceCount": 56,
+      "corruptedCount": 10,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Boots_dex",
+      "group": "鞋子",
+      "name": "鞋子 (闪避)",
+      "craftType": "armour",
+      "itemCount": 33,
+      "normalCount": 129,
+      "prefixCount": 44,
+      "suffixCount": 85,
+      "desecratedCount": 15,
+      "essenceCount": 56,
+      "corruptedCount": 10,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Boots_int",
+      "group": "鞋子",
+      "name": "鞋子 (能量护盾)",
+      "craftType": "armour",
+      "itemCount": 33,
+      "normalCount": 125,
+      "prefixCount": 44,
+      "suffixCount": 81,
+      "desecratedCount": 15,
+      "essenceCount": 56,
+      "corruptedCount": 10,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Boots_str_dex",
+      "group": "鞋子",
+      "name": "鞋子 (护甲/闪避)",
+      "craftType": "armour",
+      "itemCount": 28,
+      "normalCount": 139,
+      "prefixCount": 41,
+      "suffixCount": 98,
+      "desecratedCount": 15,
+      "essenceCount": 56,
+      "corruptedCount": 10,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Boots_str_int",
+      "group": "鞋子",
+      "name": "鞋子 (护甲/护盾)",
+      "craftType": "armour",
+      "itemCount": 27,
+      "normalCount": 135,
+      "prefixCount": 41,
+      "suffixCount": 94,
+      "desecratedCount": 15,
+      "essenceCount": 56,
+      "corruptedCount": 10,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Boots_dex_int",
+      "group": "鞋子",
+      "name": "鞋子 (闪避/护盾)",
+      "craftType": "armour",
+      "itemCount": 27,
+      "normalCount": 135,
+      "prefixCount": 41,
+      "suffixCount": 94,
+      "desecratedCount": 15,
+      "essenceCount": 56,
+      "corruptedCount": 10,
+      "bloodmarkCount": 3
+    },
+    {
+      "id": "Amulets",
+      "group": "饰品",
+      "name": "项链",
+      "craftType": "jewellery",
+      "itemCount": 26,
+      "normalCount": 212,
+      "prefixCount": 81,
+      "suffixCount": 131,
+      "desecratedCount": 31,
+      "essenceCount": 40,
+      "corruptedCount": 12,
+      "bloodmarkCount": 9
+    },
+    {
+      "id": "Rings",
+      "group": "饰品",
+      "name": "戒指",
+      "craftType": "jewellery",
+      "itemCount": 29,
+      "normalCount": 203,
+      "prefixCount": 100,
+      "suffixCount": 103,
+      "desecratedCount": 22,
+      "essenceCount": 37,
+      "corruptedCount": 12,
+      "bloodmarkCount": 5
+    },
+    {
+      "id": "Belts",
+      "group": "饰品",
+      "name": "腰带",
+      "craftType": "jewellery",
+      "itemCount": 21,
+      "normalCount": 140,
+      "prefixCount": 58,
+      "suffixCount": 82,
+      "desecratedCount": 21,
+      "essenceCount": 35,
+      "corruptedCount": 12,
+      "bloodmarkCount": 8
+    },
+    {
+      "id": "Ruby",
+      "group": "珠宝",
+      "name": "红玉",
+      "craftType": "jewel",
+      "itemCount": 1,
+      "normalCount": 53,
+      "prefixCount": 29,
+      "suffixCount": 24,
+      "desecratedCount": 30,
+      "essenceCount": 0,
+      "corruptedCount": 11,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Emerald",
+      "group": "珠宝",
+      "name": "翡翠",
+      "craftType": "jewel",
+      "itemCount": 1,
+      "normalCount": 76,
+      "prefixCount": 34,
+      "suffixCount": 42,
+      "desecratedCount": 30,
+      "essenceCount": 0,
+      "corruptedCount": 11,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Sapphire",
+      "group": "珠宝",
+      "name": "蓝玉",
+      "craftType": "jewel",
+      "itemCount": 1,
+      "normalCount": 60,
+      "prefixCount": 26,
+      "suffixCount": 34,
+      "desecratedCount": 30,
+      "essenceCount": 0,
+      "corruptedCount": 11,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Time-Lost_Ruby",
+      "group": "珠宝",
+      "name": "失落红玉",
+      "craftType": "jewel",
+      "itemCount": 1,
+      "normalCount": 56,
+      "prefixCount": 31,
+      "suffixCount": 25,
+      "desecratedCount": 12,
+      "essenceCount": 0,
+      "corruptedCount": 11,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Time-Lost_Emerald",
+      "group": "珠宝",
+      "name": "失落翡翠",
+      "craftType": "jewel",
+      "itemCount": 1,
+      "normalCount": 78,
+      "prefixCount": 35,
+      "suffixCount": 43,
+      "desecratedCount": 12,
+      "essenceCount": 0,
+      "corruptedCount": 11,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Time-Lost_Sapphire",
+      "group": "珠宝",
+      "name": "失落蓝玉",
+      "craftType": "jewel",
+      "itemCount": 1,
+      "normalCount": 63,
+      "prefixCount": 28,
+      "suffixCount": 35,
+      "desecratedCount": 12,
+      "essenceCount": 0,
+      "corruptedCount": 11,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Life_Flasks",
+      "group": "药剂/护符",
+      "name": "生命药剂",
+      "craftType": "flask",
+      "itemCount": 9,
+      "normalCount": 57,
+      "prefixCount": 33,
+      "suffixCount": 24,
+      "desecratedCount": 0,
+      "essenceCount": 0,
+      "corruptedCount": 0,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Mana_Flasks",
+      "group": "药剂/护符",
+      "name": "魔力药剂",
+      "craftType": "flask",
+      "itemCount": 10,
+      "normalCount": 57,
+      "prefixCount": 33,
+      "suffixCount": 24,
+      "desecratedCount": 0,
+      "essenceCount": 0,
+      "corruptedCount": 0,
+      "bloodmarkCount": 0
+    },
+    {
+      "id": "Charms",
+      "group": "药剂/护符",
+      "name": "咒符",
+      "craftType": "flask",
+      "itemCount": 13,
+      "normalCount": 51,
+      "prefixCount": 27,
+      "suffixCount": 24,
+      "desecratedCount": 0,
+      "essenceCount": 0,
+      "corruptedCount": 0,
+      "bloodmarkCount": 0
+    }
+  ],
+  "essences": [
+    {
+      "name": "次级磨蚀精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/PhysicalEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级烈焰精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级冰霜精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级电光精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级激战精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttackEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级急速精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级永恒精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "磨蚀精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/PhysicalEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "烈焰精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "冰霜精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "电光精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "激战精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttackEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "急速精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "永恒精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效磨蚀精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterPhysicalEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效烈焰精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterFireEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效冰霜精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterColdEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效电光精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterLightningEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效激战精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttackEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效急速精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterSpeedEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效永恒精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttributeEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级寻觅精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CriticalEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "寻觅精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CriticalEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效寻觅精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterCriticalEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "完美磨蚀精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/PhysicalEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美烈焰精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美冰霜精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美电光精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美激战精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttackEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美急速精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "深渊精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "防护合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ImpureVerisium.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "棱镜合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SovereignVerisium.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "君王合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy1.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "天界合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy4.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "超凡合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy5.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "次级魔法精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CasterEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "魔法精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CasterEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效魔法精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterCasterEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级迅捷精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedCasterEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "迅捷精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedCasterEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效迅捷精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterSpeedCasterEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "完美魔法精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CasterEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美迅捷精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/SpeedCasterEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "适性合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ChippedVerisium.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "神秘合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/CelestialVerisium.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "符文缚者的合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy2.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "符文之父的合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy3.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "次级命令精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AllyEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "命令精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AllyEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效命令精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAllyEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "完美命令精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AllyEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "浮夸精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceHysteria.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "次级身躯精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LifeEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级强化精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/DefencesEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级摧灭精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ChaosEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强化精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/DefencesEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "摧灭精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ChaosEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效强化精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterDefencesEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效摧灭精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterChaosEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级绝缘精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireResistanceEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "绝缘精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireResistanceEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效绝缘精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterFireResistanceEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级熔解精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdResistanceEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "熔解精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdResistanceEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效熔解精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterColdResistanceEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级接地精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningResistanceEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "接地精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningResistanceEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效接地精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterLightningResistanceEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "迅捷合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/PureVerisium.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "身躯精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LifeEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效身躯精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterLifeEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "完美身躯精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LifeEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美摧灭精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ChaosEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "谵妄精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceDelirium.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美寻觅精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CriticalEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "扩展合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/StandardVerisium.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "飓风合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ImbuedVerisium.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "次级心灵精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ManaEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "心灵精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ManaEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效心灵精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterManaEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "次级丰裕精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/RarityResistanceEssenceLesser.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "丰裕精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/RarityResistanceEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "强效丰裕精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterRarityResistanceEssence.webp",
+      "isPerfect": false,
+      "pool": "essence"
+    },
+    {
+      "name": "完美熔解精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdResistanceEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "极恐精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceHorror.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美接地精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningResistanceEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美丰裕精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/RarityResistanceEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美强化精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/DefencesEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美永恒精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "裂隙精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/BreachEssence.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "符文合金",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ScrapVerisium.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美心灵精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ManaEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "错乱精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceInsanity.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    },
+    {
+      "name": "完美绝缘精华",
+      "icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/FireResistanceEssencePerfect.webp",
+      "isPerfect": true,
+      "pool": "perfect_essence"
+    }
+  ]
+}

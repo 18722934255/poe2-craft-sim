@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+.git
+.env
+*.bat
+cache
+cache_cn
+data_tw
+build_data.py
+build_data_cn.py
+verify_data.py
+赚钱指南_1.0.md
+_scripts/*
+!_scripts/live_currency.json
+!_scripts/live_essences.json
+!_scripts/scout_items_raw.json

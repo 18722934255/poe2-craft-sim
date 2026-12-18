@@ -1,0 +1,1 @@
+# 本项目仅使用 Python 3 标准库（http.server / urllib / json），无需安装第三方包。

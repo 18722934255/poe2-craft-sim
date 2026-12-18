@@ -1,0 +1,355 @@
+{
+  "note": "推荐制作装备 — 成本/利润（成本按实时价动态计算；售价为参考估价，实际请以官网 trade2 最低挂价为准）",
+  "plans": [
+    {
+      "id": "ms-boots",
+      "name": "移速双抗鞋",
+      "icon": "🥾",
+      "goal": "30%+ 移动速度 · 2 条元素抗性",
+      "base": "Magic 靴（ilvl 82）已有 30%+ 移速 + 1 条抗性",
+      "baseCost": [
+        1,
+        5
+      ],
+      "steps": [
+        "trade2 搜 Magic 靴 ilvl 82：30%+ 移速 + 1 条抗性（1~5 C）",
+        "Greater Essence of 缺的那类抗性（Grounding/Thawing/Insulation）→ 稀有 + 保底 31-35% 抗性",
+        "Omen of Sinistral Exaltation + 崇高石 → 必出前缀（生命/防御）",
+        "再来 2 个崇高石补满；有空位可再用 Omen of Dextral Exaltation 定向补后缀抗性",
+        "护甲片→品质 20%，巧匠石→符文孔，打抗性符文"
+      ],
+      "costItems": [
+        {
+          "label": "Greater Essence of Grounding",
+          "key": "essence:Greater Essence of Grounding",
+          "qty": 1
+        },
+        {
+          "label": "Omen of Sinistral Exaltation",
+          "key": "omen:Omen of Sinistral Exaltation",
+          "qty": 1
+        },
+        {
+          "label": "Exalted Orb",
+          "key": "currency:exalted",
+          "qty": 3
+        },
+        {
+          "label": "Omen of Dextral Exaltation",
+          "key": "omen:Omen of Dextral Exaltation",
+          "qty": 1
+        }
+      ],
+      "sell": [
+        40,
+        80
+      ],
+      "src": "ConquestCapped 1.0 指南：30% 移速双抗鞋 15-35 Ex 可自造",
+      "trade2": {
+        "category": "armour.boots",
+        "ilvlMin": 82,
+        "stats": [
+          {
+            "id": "explicit.stat_2250533757",
+            "min": 30,
+            "label": "移动速度 30%+"
+          }
+        ],
+        "countStats": {
+          "ids": [
+            "explicit.stat_3372524247",
+            "explicit.stat_4220027924",
+            "explicit.stat_1671376347"
+          ],
+          "min": 2,
+          "minValue": 20,
+          "label": "至少 2 条抗性 ≥20%"
+        },
+        "note": "稀有靴 ilvl 82 · 移速 30%+ · 2 条抗性 ≥20%"
+      }
+    },
+    {
+      "id": "life-res-ring",
+      "name": "生命双抗戒",
+      "icon": "💍",
+      "goal": "最大生命 + 2 条元素抗性",
+      "base": "Magic 戒指（ilvl 82）已有 高生命 + 1 条抗性",
+      "baseCost": [
+        0.5,
+        3
+      ],
+      "steps": [
+        "trade2 搜 Magic 戒指 ilvl 82：高生命 + 1 条抗性（~1 C）",
+        "Greater Essence of Grounding（抗性）→ 稀有 + 保底抗性",
+        "崇高石补齐前缀/后缀（前缀=生命，后缀=抗性）",
+        "也可以用 Greater Essence of the Body 保证生命"
+      ],
+      "costItems": [
+        {
+          "label": "Greater Essence of Grounding",
+          "key": "essence:Greater Essence of Grounding",
+          "qty": 1
+        },
+        {
+          "label": "Exalted Orb",
+          "key": "currency:exalted",
+          "qty": 2
+        }
+      ],
+      "sell": [
+        15,
+        40
+      ],
+      "src": "通用流派刚需·量大好卖",
+      "trade2": {
+        "category": "accessory.ring",
+        "ilvlMin": 82,
+        "stats": [
+          {
+            "id": "explicit.stat_3299347043",
+            "min": 50,
+            "label": "最大生命 50+"
+          }
+        ],
+        "countStats": {
+          "ids": [
+            "explicit.stat_3372524247",
+            "explicit.stat_4220027924",
+            "explicit.stat_1671376347"
+          ],
+          "min": 2,
+          "minValue": 20,
+          "label": "至少 2 条抗性 ≥20%"
+        },
+        "note": "稀有戒指 ilvl 82 · 生命 50+ · 2 条抗性 ≥20%"
+      }
+    },
+    {
+      "id": "spell-wand",
+      "name": "+2 法术等级 法杖",
+      "icon": "🪄",
+      "goal": "+2 全部法术技能等级 · 施法速度",
+      "base": "魔法 法杖 ilvl 81+（先洗出施法速度等好后缀）",
+      "baseCost": [
+        1,
+        3
+      ],
+      "steps": [
+        "take 法杖 ilvl 81+：Greater Orb of Transmutation + Greater Orb of Augmentation 洗出 施法速度 后缀",
+        "Regal Orb → 稀有（别用精髓！保留 crafted 位置）",
+        "Omen of Dextral Exaltation + 崇高石 → 必出后缀（施法速度/暴击）",
+        "Omen of Sinistral Crystallisation + Perfect Essence of Sorcery → 移除前缀并加 +2 全部法术技能等级",
+        "补满前缀：Omen of Sinistral Exaltation + 崇高石",
+        "Arcanist's Etcher → 品质；巧匠石 → 符文"
+      ],
+      "costItems": [
+        {
+          "label": "Perfect Essence of Sorcery",
+          "key": "essence:Perfect Essence of Sorcery",
+          "qty": 1
+        },
+        {
+          "label": "Omen of Sinistral Crystallisation",
+          "key": "omen:Omen of Sinistral Crystallisation",
+          "qty": 1
+        },
+        {
+          "label": "Omen of Dextral Exaltation",
+          "key": "omen:Omen of Dextral Exaltation",
+          "qty": 1
+        },
+        {
+          "label": "Exalted Orb",
+          "key": "currency:exalted",
+          "qty": 3
+        }
+      ],
+      "sell": [
+        70,
+        110
+      ],
+      "src": "ConquestCapped 1.0 指南示例：~70-110 成本（当时价）",
+      "trade2": {
+        "category": "weapon.wand",
+        "ilvlMin": 81,
+        "stats": [
+          {
+            "id": "explicit.stat_124131830",
+            "min": 2,
+            "label": "+2 全部法术技能等级"
+          }
+        ],
+        "countStats": null,
+        "note": "稀有法杖 ilvl 81 · +2 全部法术技能等级"
+      }
+    },
+    {
+      "id": "life-res-amulet",
+      "name": "生命抗性项链",
+      "icon": "📿",
+      "goal": "高最大生命 + 2 条抗性（或 +1 技能词）",
+      "base": "Magic 项链（ilvl 82）已有 1 条好词",
+      "baseCost": [
+        0.5,
+        2
+      ],
+      "steps": [
+        "trade2 搜 Magic 项链 ilvl 82（带一条好词 ~1 C）",
+        "Greater Essence of the Body → 稀有 + 保底生命（注意：Body 仅项链）",
+        "Omen of Sinistral Exaltation + 崇高 → 补前缀；右旋 → 补后缀抗性",
+        "补满剩下的空位"
+      ],
+      "costItems": [
+        {
+          "label": "Greater Essence of the Body",
+          "key": "essence:Greater Essence of the Body",
+          "qty": 1
+        },
+        {
+          "label": "Omen of Sinistral Exaltation",
+          "key": "omen:Omen of Sinistral Exaltation",
+          "qty": 1
+        },
+        {
+          "label": "Exalted Orb",
+          "key": "currency:exalted",
+          "qty": 2
+        }
+      ],
+      "sell": [
+        10,
+        30
+      ],
+      "src": "法系刚需·好卖",
+      "trade2": {
+        "category": "accessory.amulet",
+        "ilvlMin": 82,
+        "stats": [
+          {
+            "id": "explicit.stat_3299347043",
+            "min": 50,
+            "label": "最大生命 50+"
+          }
+        ],
+        "countStats": {
+          "ids": [
+            "explicit.stat_3372524247",
+            "explicit.stat_4220027924",
+            "explicit.stat_1671376347"
+          ],
+          "min": 1,
+          "minValue": 20,
+          "label": "至少 1 条抗性 ≥20%"
+        },
+        "note": "稀有项链 ilvl 82 · 生命 50+ · 1 条抗性 ≥20%"
+      }
+    },
+    {
+      "id": "gloves-life-speed",
+      "name": "攻速生命抗性手套",
+      "icon": "🧤",
+      "goal": "攻击速度 + 最大生命 + 抗性",
+      "base": "Magic 手套（ilvl 82）已有 攻击速度",
+      "baseCost": [
+        0.5,
+        2
+      ],
+      "steps": [
+        "拍卖行搜 Magic 手套 ilvl 82：带 攻击速度 后缀",
+        "Greater Essence of the Body → 稀有 + 保底 生命",
+        "崇高价补 抗性/攻速",
+        "补满 剩余"
+      ],
+      "costItems": [
+        {
+          "label": "Greater Essence of the Body",
+          "key": "essence:Greater Essence of the Body",
+          "qty": 1
+        },
+        {
+          "label": "Exalted Orb",
+          "key": "currency:exalted",
+          "qty": 2
+        }
+      ],
+      "sell": [
+        10,
+        25
+      ],
+      "src": "物理流派主流",
+      "trade2": {
+        "category": "armour.gloves",
+        "ilvlMin": 82,
+        "stats": [
+          {
+            "id": "explicit.stat_681332047",
+            "min": 10,
+            "label": "攻击速度 10%+"
+          },
+          {
+            "id": "explicit.stat_3299347043",
+            "min": 40,
+            "label": "最大生命 40+"
+          }
+        ],
+        "countStats": null,
+        "note": "稀有手套 ilvl 82 · 攻速 10%+ · 生命 40+"
+      }
+    },
+    {
+      "id": "cheap-belt",
+      "name": "血抗腰带（最便宜起手）",
+      "icon": "🎗️",
+      "goal": "最大生命 + 抗性",
+      "base": "任意白底 腰带（ilvl 82）",
+      "baseCost": [
+        0.0,
+        0.2
+      ],
+      "steps": [
+        "拾或叫 trade 白底腰带 ilvl 82（免费~0.2C）",
+        "点金石（0.19 C）→ 稀有 4 条词",
+        "如果出了 生命/抗性 就用崇高石补；不出就洗完重来"
+      ],
+      "costItems": [
+        {
+          "label": "Orb of Alchemy",
+          "key": "currency:alch",
+          "qty": 1
+        },
+        {
+          "label": "Exalted Orb",
+          "key": "currency:exalted",
+          "qty": 2
+        }
+      ],
+      "sell": [
+        5,
+        15
+      ],
+      "src": "极低预算入门：成本 <1 C，出 3 条有效词就值钱",
+      "trade2": {
+        "category": "accessory.belt",
+        "ilvlMin": 82,
+        "stats": [
+          {
+            "id": "explicit.stat_3299347043",
+            "min": 50,
+            "label": "最大生命 50+"
+          }
+        ],
+        "countStats": {
+          "ids": [
+            "explicit.stat_3372524247",
+            "explicit.stat_4220027924",
+            "explicit.stat_1671376347"
+          ],
+          "min": 1,
+          "minValue": 20,
+          "label": "至少 1 条抗性 ≥20%"
+        },
+        "note": "稀有腰带 ilvl 82 · 生命 50+ · 1 条抗性 ≥20%"
+      }
+    }
+  ]
+}

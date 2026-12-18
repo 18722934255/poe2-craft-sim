@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: poe2-craft-sim
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python server.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: POE2_SCOUT_LEAGUE
+        value: Conquerors of Wraeclast
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: POE2_AI_BASE
+        sync: false
+      - key: POE2_AI_MODEL
+        sync: false

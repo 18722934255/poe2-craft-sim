@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+*.bat
+cache/
+cache_cn/
+data_tw/
+_scripts/*
+!_scripts/live_currency.json
+!_scripts/live_essences.json
+!_scripts/scout_items_raw.json

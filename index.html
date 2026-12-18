@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoE2 做装模拟器 · 瓦尔克拉斯征服者 1.0 (简体词缀库)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">PoE2 · 1.0</div>
+      <div>
+        <h1>流放之路 2 做装模拟器</h1>
+        <p class="sub">资料来源：PoE2DB 简体中文词缀库 (8,200+ 常规词缀 · 精髓 · 深渊亵渎 · 征服者血瓶 · 腐化附魔)</p>
+      </div>
+    </div>
+    <div class="topbar-controls">
+      <label class="ctrl-group">
+        <span>类别</span>
+        <select id="categorySelect"></select>
+      </label>
+      <label class="ctrl-group">
+        <span>基底</span>
+        <select id="baseSelect"></select>
+      </label>
+      <label class="ctrl-group ctrl-num">
+        <span>物品等级 (ilvl)</span>
+        <input id="ilvlInput" type="number" min="1" max="100" value="84" />
+      </label>
+      <label class="ctrl-group ctrl-num">
+        <span>品质 %</span>
+        <input id="qualityInput" type="number" min="0" max="30" value="20" />
+      </label>
+      <div class="topbar-actions">
+        <button id="btnUndo" class="btn btn-ghost" title="复原上一步做装" disabled>↶ 复原</button>
+        <button id="btnReset" class="btn btn-danger" title="重置为普通白装">⟲ 重置白装</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- 左侧：通货 / 预兆 / 精髓 / 亵渎 / 征服者操作台 -->
+    <section class="panel panel-left">
+      <div class="tabs" id="craftTabs">
+        <button class="tab active" data-tab="orbs">通货·预兆</button>
+        <button class="tab" data-tab="essences">精髓工艺</button>
+        <button class="tab" data-tab="special">亵渎·血瓶</button>
+        <button class="tab" data-tab="autocraft">自动连点</button>
+        <button class="tab" data-tab="profit">💰 赚钱</button>
+        <button class="tab" data-tab="live">📈 实时</button>
+      </div>
+
+      <!-- Tab 1: 通货与预兆 -->
+      <div class="tab-body active" id="tab-orbs">
+        <div class="section-label">基础 / 高阶 / 完美通货（点击直接套用至装备）</div>
+        <div class="orb-grid" id="orbGrid"></div>
+
+        <div class="section-label" style="margin-top:14px;">
+          启用预兆 (Omen) <span class="hint">可预先勾选，下次使用对应通货自动触发并消耗</span>
+        </div>
+        <div class="omen-grid" id="omenGrid"></div>
+      </div>
+
+      <!-- Tab 2: 精髓 -->
+      <div class="tab-body" id="tab-essences">
+        <div class="filter-row">
+          <input id="essenceSearch" type="search" placeholder="搜寻精髓名称或词缀效果…" />
+          <select id="essenceTypeFilter">
+            <option value="all">全部精髓</option>
+            <option value="normal">低阶/一般/高阶（魔→稀）</option>
+            <option value="perfect">完美/腐化（稀：移除+赋予）</option>
+          </select>
+        </div>
+        <div class="section-label">精髓预兆：<span id="essenceOmenStatus" class="accent">无</span></div>
+        <div class="essence-list" id="essenceList"></div>
+      </div>
+
+      <!-- Tab 3: 深渊亵渎 & 征服者血瓶 -->
+      <div class="tab-body" id="tab-special">
+        <div class="section-label">深渊亵渎工艺（稀有装备）</div>
+        <div class="special-box">
+          <p class="muted">点击下方骨骸进行亵渎，从 3 个深渊词缀中挑选 1 个揭露。可先在“通货 &amp; 预兆”分页启用死灵术／回响／领主等预兆。</p>
+          <div class="btn-row">
+            <button id="btnDesecrate" class="btn btn-abyss">☠ 进行深渊亵渎（骨骸/颅骨）</button>
+          </div>
+          <div class="omen-inline" id="abyssOmenList"></div>
+        </div>
+
+        <div class="section-label" style="margin-top:14px;">1.0 瓦尔克拉斯征服者 · 鲜血标记 (Bloodvials)</div>
+        <div class="special-box">
+          <p class="muted">选择装备上一条后缀词缀，替换为 1.0 赛季鲜血标记词缀（仅支援武器、护甲与饰品）。</p>
+          <div id="bloodmarkPanel"></div>
+        </div>
+      </div>
+
+      <!-- Tab 4: 自动连点模拟 -->
+      <div class="tab-body" id="tab-autocraft">
+        <div class="section-label">目标词缀自动洗装模拟</div>
+        <div class="special-box">
+          <p class="muted">1) 在右侧词缀表中点击“+ 设为目标”加入 1~3 条目标词缀；2) 选择洗装手法并执行连点。</p>
+          <div id="targetModList" class="target-list"></div>
+          <div class="auto-controls">
+            <label>洗装方式
+              <select id="autoMethod">
+                <option value="chaos">混沌石连洗（稀有装替换词缀）</option>
+                <option value="greater_chaos">高阶混沌石连洗（ilvl>=35 保底）</option>
+                <option value="perfect_chaos">完美混沌石连洗（ilvl>=50 保底）</option>
+                <option value="transmute_aug">白装 → 蜕变 + 增幅（洗魔法底）</option>
+                <option value="alch_reset">重置白装 → 点金石（4词缀洗法）</option>
+                <option value="exalt_loop">混沌留空 + 崇高补满</option>
+              </select>
+            </label>
+            <label>最大尝试次数
+              <input id="autoMaxTries" type="number" min="10" max="10000" value="1000" />
+            </label>
+          </div>
+          <div class="btn-row">
+            <button id="btnRunAuto" class="btn btn-gold">▶ 开始自动做装</button>
+            <button id="btnClearTargets" class="btn btn-ghost">清空目标</button>
+          </div>
+          <div id="autoResult" class="auto-result"></div>
+        </div>
+      </div>
+
+      <!-- Tab 5: 赚钱 / 低成本做装 & 上架售卖 -->
+      <div class="tab-body" id="tab-profit">
+        <div class="section-label">💰 低成本做装 → 上架集市 赚钱指南</div>
+
+        <div class="special-box">
+          <div class="section-label" style="margin-bottom:4px;">① 当前装备估值</div>
+          <div id="profitValuation" class="pv-box"></div>
+          <div class="btn-row" style="margin-top:6px;">
+            <button id="btnPriceCheck" class="btn btn-gold">💰 给这件装备估价</button>
+          </div>
+        </div>
+
+        <div class="special-box">
+          <div class="section-label" style="margin-bottom:4px;">② 推荐：最便宜的做装路线（按预算）</div>
+          <div class="btn-row" id="profitBudgetRow">
+            <button class="pill active" data-budget="cheap">💰 极低预算 (&lt;5C)</button>
+            <button class="pill" data-budget="mid">💰💰 中低预算 (&lt;30C)</button>
+            <button class="pill" data-budget="high">💰💰💰 有本钱</button>
+          </div>
+          <div id="profitRoute" class="pv-box"></div>
+        </div>
+
+        <div class="special-box">
+          <div class="section-label" style="margin-bottom:4px;">③ 卖什么最赚钱（1.0 热销品）</div>
+          <div id="profitHotList"></div>
+        </div>
+
+        <div class="special-box">
+          <div class="section-label" style="margin-bottom:4px;">④ 上架集市（2 种方法）</div>
+          <div class="pv-steps">
+            <div><strong>方法 A：商人标签（Merchant's Tab / 异步上架）</strong> — 装备、传世、宝石等非堆叠物品。<br>
+            解锁：第 4 章找 <b>Ange</b> → 邀请到藏身处（需完成任务 Hostile Takeover）。<br>
+            流程：找 Ange → Merchant's Tab → 把装备拖进去 → 输入币种+价格（1 件 1 价）→ 放到公开上架（自动出现在官网 Trade 搜索页面）。<br>
+            费用：<b>卖家免上架费</b>；买家付一笔系统金币税（按稀有度/掉落等级算，游戏内显示）；卖掉的币放在 Ange 的 <b>Earnings</b> 标签领取。<br>
+            注意：Merchant's Tab 要商城买，或由 <b>2025-08-29 前买的 Premium Tab</b> 转换（之后买的不能转，Quad Tab 不能转，SSF 不可用）。</div>
+            <div style="margin-top:6px;"><strong>方法 B：公开仓库页标价（Stash Tab 对所有人可见）</strong> — 老方法，同样会在官网 Trade 出现。<br>
+            流程：把 Premium 仓库设为 Public → 右键物品设置价格 → 换图后官网可见 → 买家发 whispering 时，<b>邀请他进队 → 他来你藏身处 → 打开交易窗口</b>。</div>
+            <div style="margin-top:6px;"><strong>方法 C：通货兑换（Currency Exchange）</strong> — 只适合堆叠类（通货/精髓/预兆/碎片/宝石等），是异步挂单：设好比例付金币手续费 → 有人下匹配单子自动成交。</div>
+            <div class="muted" style="margin-top:6px;">定价技巧：先在官网 <a href="https://www.pathofexile.com/trade2/search/poe2/" target="_blank" style="color:#38bdf8;">trade2 搜索页</a>搜同款（同基底+同词缀），看「同样的装备最低挂多少」，<b>比最低价低 5~10%</b> 或就挂最低价能最快卖掉。不要挂高价等，同款太多。</div>
+            <div style="margin-top:8px;border-top:1px dashed #2c374f;padding-top:6px;">
+              <strong>🔎 怎么查官网价格（3 种方法）</strong>
+              <ol style="margin:4px 0 0 16px;padding:0;line-height:1.55;">
+                <li><b>官网 Trade 搜索</b> → <a href="https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast" target="_blank" style="color:#38bdf8;">pathofexile.com/trade2/search/poe2/Conquerors of Wraeclast</a>（要先登录）。左边选 <b class="accent">League = Conquerors of Wraeclast</b>，搜 <b>Item Category</b>（如 Boots）→ 填 <b>Item Level min 82</b> → 填词缀<b>词条筛选</b>（如 30% increased Movement Speed、+#% to Fire Resistance）→ 右下 <b>Sort: Price (asc)</b> → 最上面那个价就是「当前最低挂价」，往下翻前 10 个看市场价带。</li>
+                <li><b>游戏内查价</b>：把鼠标放在物品上，<b>按住 Alt + Shift + 左键</b> → 游戏内直接弹出官方价格提示（基于 trade2 报价）。</li>
+                <li><b>第三方工具</b>（辅助）：如 poe2lens / poe2db 的 Price 等网站；但以官方 trade2 为准。</li>
+              </ol>
+              <div class="muted" style="margin-top:4px;">※ 本站的「💰 当前装备估值」是按词缀好卖度评分的<b>启发式估价</b>，不是官网真实挂价；要挂出去前请按上面的方法去 trade2 查同款。</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="special-box">
+          <div class="section-label" style="margin-bottom:4px;">⑤ 低价做装 = 赚钱 的核心心法</div>
+          <ul class="pv-list">
+            <li><strong>只做「好卖常见词缀」</strong>：抗性、生命、移动速度（鞋）、攻击/施法速度、暴击、+技能等级、生命偷取等 — 通用、所有人要。</li>
+            <li><strong>先买底材，再看原料成本</strong>：在 trade2 搜「已经带 1~2 条好词的魔法(Magic)底」通常只 1~5 Ex；别从白装硬洗。</li>
+            <li><strong>核心套路：魔法底 + 高阶精髓</strong>（Greater/Perfect Essence）→ 保证你的第 3 条词是你要的（例如鞋的 30%+移速、戒指的生命/抗性）→ 剩下 3 个空位用 Exalted Orb + 预兆 补满。</li>
+            <li><strong>要省通货 → 用高阶/完美通货</strong>：完美增幅只出 70+ 级词（词缀更强, 但买价略高）。算清楚了就知道是否值。</li>
+            <li><strong>别乱用：</strong>混沌石刷满装（抽到自己都不认得了）、在垃圾底上打完美通货、没算过就点瓦尔宝珠（瓦了不可逆）、无预算上 完美崇高（41C 一次）。</li>
+            <li><strong>算总账：</strong>卖价 −（底材+所有消耗的通货）−15%流动折让 = 利润；低于 20% 利润就不要做这一锅。</li>
+            <li><strong>不囤货</strong>：挂上去 24 小时内没卖 → 降价 10%。每天更新上架即可。</li>
+          </ul>
+        </div>
+
+        <div class="special-box">
+          <div class="section-label" style="margin-bottom:4px;">⑥ 🛠 候选制作方案 · 做法与制作成本（材料按实时价）</div>
+          <div class="btn-row" style="margin-bottom:4px;">
+            <button id="btnRecRefresh" class="btn btn-gold">⟳ 重新计算（拉最新实时价）</button>
+            <span id="recStatus" class="muted"></span>
+          </div>
+          <div id="recList" class="rec-list"></div>
+          <p class="muted" style="margin-top:6px;">这里只列做法与制作成本（底材估价 + 明细通货/精髓/预兆，按 poe2scout 实时价动态算）。「值不值得做」以下方官方 trade2 挂价查询结果为准。</p>
+        </div>
+        <div class="special-box" style="margin-top:6px;">
+          <div class="section-label" style="margin-bottom:4px;">🏛 官方 trade2 价格 → 按官网价重新推荐「做什么」</div>
+          <div class="btn-row" style="margin-bottom:4px;">
+            <button id="btnOfficialPrice" class="btn btn-gold">🏛 查官网价（trade2）</button>
+            <span class="muted">官方 API 有限流：每次约 40~120 秒（网络慢时更久），结果缓存 10 分钟</span>
+          </div>
+          <div id="recOfficialList"></div>
+        </div>
+      </div>
+
+      <!-- Tab 6: 📈 实时价格监测 -->
+      <div class="tab-body" id="tab-live">
+        <div class="section-label">📈 实时价格监测 <span class="hint">数据源 poe2scout.com · 每 60 秒自动刷新</span></div>
+
+        <div class="live-status-bar">
+          <span id="liveStatus" class="live-status">尚未加载</span>
+          <span id="liveTime" class="muted"></span>
+        </div>
+
+        <div class="btn-row">
+          <button id="btnLiveRefresh" class="btn btn-gold">⟳ 立即刷新</button>
+          <label class="chk-inline" style="margin-left:4px;">
+            <input type="checkbox" id="liveAutoRefresh" checked />
+            <span>自动刷新</span>
+          </label>
+        </div>
+
+        <div class="filter-row">
+          <select id="liveCategory">
+            <option value="currency">通货 (Currency · 38)</option>
+            <option value="essences">精髓 (Essences · 82)</option>
+            <option value="runes">符文/增幅 (Augments · 141)</option>
+            <option value="fragments">碎片 (Fragments · 17)</option>
+          </select>
+          <input id="liveSearch" type="search" placeholder="搜尋名称…" />
+        </div>
+
+        <div class="filter-row">
+          <select id="liveSort">
+            <option value="price-desc">价格 高→低</option>
+            <option value="price-asc">价格 低→高</option>
+            <option value="change-desc">涨跌幅 高→低</option>
+            <option value="change-asc">涨跌幅 低→高</option>
+            <option value="qty-desc">成交量 高→低</option>
+          </select>
+          <select id="liveRef">
+            <option value="chaos">以 Chaos 计价</option>
+            <option value="divine">以 Divine 计价</option>
+          </select>
+        </div>
+
+        <div id="liveSummary" class="live-summary"></div>
+        <div id="liveTable" class="live-table"></div>
+
+        <div class="special-box" style="margin-top:8px;">
+          <div class="muted">💡 怎么用：<br>
+          1) 你手上有通货时，这里看「当前价」再决定卖出还是留；<br>
+          2) 「24h 变化」为绿色 → 涨价中，可以等等再卖；红色 → 在跌，赶快出；<br>
+          3) 做装成本会自动按这里的实时价算（在「💰 赚钱」页和消耗统计里）。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 中间：拟真装备卡片 + 词缀槽位 + 操作纪录 -->
+    <section class="panel panel-center">
+      <div class="item-stage">
+        <div id="itemCard" class="poe-item rarity-normal">
+          <div class="item-header">
+            <div class="item-name" id="itemName">粗制弓</div>
+            <div class="item-base" id="itemBase">弓</div>
+          </div>
+          <div class="item-body">
+            <div class="item-icon-wrap">
+              <img id="itemIcon" alt="" />
+            </div>
+            <div id="itemProps" class="item-props"></div>
+            <div id="itemReqs" class="item-reqs"></div>
+            <div id="itemImplicits" class="item-implicits"></div>
+            <div id="itemExplicits" class="item-explicits"></div>
+            <div id="itemFlags" class="item-flags"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 词缀结构详细列表（含 T 阶级与手动微调） -->
+      <div class="affix-breakdown">
+        <div class="breakdown-col">
+          <div class="breakdown-title">前缀 Prefix (<span id="prefixCount">0</span>/<span id="prefixMax">3</span>)</div>
+          <div id="prefixSlots" class="slot-list"></div>
+        </div>
+        <div class="breakdown-col">
+          <div class="breakdown-title">后缀 Suffix (<span id="suffixCount">0</span>/<span id="suffixMax">3</span>)</div>
+          <div id="suffixSlots" class="slot-list"></div>
+        </div>
+      </div>
+
+      <!-- 消耗统计 & 做装日志 -->
+      <div class="stats-panel">
+        <div class="stats-header">
+          <span>累计消耗统计 <small id="costSummary" class="accent"></small></span>
+          <button id="btnClearHistory" class="btn-mini">清除纪录</button>
+        </div>
+        <div id="spentChips" class="spent-chips"></div>
+        <div id="craftLog" class="craft-log"></div>
+      </div>
+    </section>
+
+    <!-- 右侧：PoE2DB 简体词缀数据库 & 即时几率表 -->
+    <section class="panel panel-right">
+      <div class="right-head">
+        <h2>PoE2DB 简体词缀库 &amp; 即时几率</h2>
+        <span id="poolSummary" class="muted"></span>
+      </div>
+      <div class="filter-row">
+        <input id="modSearch" type="search" placeholder="搜寻词缀文字、名称或标签（如 物理、抗性、技能等级）…" />
+        <select id="modPoolSelect">
+          <option value="normal">常规前后缀</option>
+          <option value="desecrated">深渊亵渎词缀</option>
+          <option value="essence">精髓专属词缀</option>
+          <option value="bloodmark">1.0 鲜血标记</option>
+          <option value="corrupted">瓦尔腐化附魔</option>
+        </select>
+      </div>
+      <div class="sub-filter-row">
+        <div class="pill-group" id="genFilter">
+          <button class="pill active" data-gen="all">全部</button>
+          <button class="pill" data-gen="1">前缀</button>
+          <button class="pill" data-gen="2">后缀</button>
+        </div>
+        <label class="chk-inline">
+          <input type="checkbox" id="chkOnlyRollable" checked />
+          <span>仅显示当前 ilvl 可骰出</span>
+        </label>
+      </div>
+      <div class="muted" style="font-size:11px;line-height:1.5;">想指定词条？展开词缀 → 点词缀行末尾的「＋装备」：把该词缀直接加到当前装备（不消耗通货；仅限 ilvl 可骰出、词缀族不重复、有空格时）。</div>
+      <div class="mod-table-wrap" id="modPoolList"></div>
+    </section>
+  </main>
+
+  <!-- ===== AI 做装顾问（floating panel）===== -->
+  <button id="aiFab" title="AI 做装顾问" aria-label="AI 做装顾问">
+    <span class="ai-fab-icon">🤖</span>
+    <span class="ai-fab-label">AI 做装顾问</span>
+  </button>
+
+  <aside id="aiPanel" class="ai-panel hidden">
+    <div class="ai-panel-head">
+      <div>
+        <h3>🤖 AI 做装顾问</h3>
+        <div class="ai-sub">根据你当前装备状态 + PoE2DB 词缀库即时解读，给出下一步建议</div>
+      </div>
+      <div class="ai-head-actions">
+        <button id="aiClear" class="btn-mini" title="清空对话">清空</button>
+        <button id="aiClose" class="btn-mini" title="收合">✕</button>
+      </div>
+    </div>
+
+    <div class="ai-chip-row" id="aiQuickChips">
+      <button class="ai-chip" data-q="我现在该用什么通货？">现在该用什么？</button>
+      <button class="ai-chip" data-q="帮我分析这件装备的词缀，还有救吗？">分析这件装备</button>
+      <button class="ai-chip" data-q="要怎么洗出我要的目标词缀？">怎么洗目标词？</button>
+      <button class="ai-chip" data-q="用这个思路可以怎么省钱？">怎么省？</button>
+    </div>
+
+    <div id="aiChatLog" class="ai-chat-log">
+      <div class="ai-msg ai-msg-bot ai-md">
+        <p>👋 我是你的 <strong>AI 做装教练</strong>。随时按左边通货，点上方快捷问题或直接发问——我会结合你当前装备词缀、目标词和实时通货价，直接给你最省钱的下一步方案。</p>
+      </div>
+    </div>
+
+    <div class="ai-input-row">
+      <textarea id="aiQuestion" rows="2" placeholder="问我下一步怎么做装…（Enter 送出，Shift+Enter 换行）"></textarea>
+      <button id="aiSend" class="btn btn-gold">送出</button>
+    </div>
+
+    <div class="ai-foot-row">
+      <label class="chk-inline">
+        <input type="checkbox" id="aiIncludePool" checked />
+        <span>附上可骰词缀库摘要（更准，比较长）</span>
+      </label>
+      <span id="aiStatus" class="ai-status"></span>
+    </div>
+  </aside>
+
+  <!-- 深渊揭露 3 选 1 视窗 -->
+  <div id="unveilModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>☠ 深渊亵渎揭露 — 选择 1 项词缀</h3>
+        <span id="unveilTypeBadge" class="badge"></span>
+      </div>
+      <p class="muted">从以下 3 个深渊词缀中选择 1 个套用至装备：</p>
+      <div id="unveilChoices" class="unveil-choices"></div>
+      <div class="modal-foot">
+        <button id="btnUnveilReroll" class="btn btn-abyss hidden">↻ 触发“深渊回响之兆”重骰选项</button>
+        <button id="btnUnveilCancel" class="btn btn-ghost">取消</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="official_price.js"></script>
+</body>
+</html>
